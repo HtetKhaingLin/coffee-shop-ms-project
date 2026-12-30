@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-label="Schedule duration before and after resource leveling">
+<rect width="1000" height="232" rx="14" fill="#103b36"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#fff">
+<text x="34" y="43" font-size="17" font-weight="bold" letter-spacing="2" fill="#bce6d5">RESOURCE LEVELING</text>
+<text x="966" y="44" text-anchor="end" font-size="19">Estimated cost unchanged at CZK 1,180,400</text>
+<g font-size="20"><text x="34" y="99">Initial plan</text><text x="34" y="154">Leveled plan</text></g>
+<rect x="194" y="76" width="517" height="30" fill="#c6d9d4"/><rect x="194" y="131" width="517" height="30" fill="#78d8b8"/><rect x="711" y="131" width="77" height="30" fill="#ffc47d"/>
+<g font-size="20" font-weight="bold"><text x="726" y="99">47 days</text><text x="803" y="154">54 days</text><text x="749" y="153" text-anchor="middle" fill="#103b36">+7</text></g>
+<text x="194" y="201" font-size="18" fill="#c6e8df">Both resource conflicts resolved  ·  14.9% longer schedule</text></g></svg>
